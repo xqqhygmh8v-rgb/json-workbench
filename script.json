@@ -1,0 +1,21 @@
+{
+  "name": "JSON Workbench",
+  "localizedNames": {
+    "zh": "JSON 工作台"
+  },
+  "icon": "curlybraces",
+  "color": "rgba(10, 132, 255, 1)",
+  "version": "1.0.0",
+  "runInApp": true,
+  "entry": "index.tsx",
+  "description": "A local JSON workbench: validate JSON with exact line and column positions, format, minify, sort keys, escape or unescape strings and copy the result — fully offline on device.",
+  "localizedDescriptions": {
+    "zh": "本地 JSON 工作台：精确定位错误行列并校验 JSON，支持格式化、压缩、键名排序、字符串转义与反转义，一键复制结果，全程离线。",
+    "en": "A local JSON workbench: validate JSON with exact line and column positions, format, minify, sort keys, escape or unescape strings and copy the result — fully offline on device."
+  },
+  "permissions": [],
+  "author": {
+    "name": "xqqhygmh8v-rgb",
+    "github": "xqqhygmh8v-rgb"
+  }
+}
